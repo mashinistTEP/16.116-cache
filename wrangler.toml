@@ -1,0 +1,5 @@
+name = "16-116-cache"
+compatibility_date = "2026-11-26"
+
+[assets]
+directory = "./client"

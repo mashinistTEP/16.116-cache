@@ -1,5 +1,6 @@
 [
     {
+        "id": "1"
         "online": "1000",
         "maxonline": "1000",
         "color": "FF0000",
@@ -10,9 +11,10 @@
         "secondname": "",
         "url": "red.br.online",
         "ip": "188.127.241.74",
-        "port": 4262
+        "port": "4262"
     },
     {
+        "id": "2"
         "online": "1000",
         "maxonline": "1000",
         "color": "FF0000",
@@ -23,6 +25,6 @@
         "secondname": "",
         "url": "green.br.online",
         "ip": "188.127.241.74",
-        "port": 4262
+        "port": "4262"
     }
 ]
